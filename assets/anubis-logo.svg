@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="238 178 1737 322" width="1737" height="322">
+  <title>Anubis</title>
+  <defs>
+    <linearGradient id="chrome" gradientUnits="userSpaceOnUse" x1="0" y1="207" x2="0" y2="472">
+      <stop offset="0" stop-color="#fdfdfd"/>
+      <stop offset="0.22" stop-color="#e4e6e9"/>
+      <stop offset="0.42" stop-color="#b8bbc0"/>
+      <stop offset="0.5" stop-color="#8b8f95"/>
+      <stop offset="0.54" stop-color="#70747a"/>
+      <stop offset="0.6" stop-color="#c8cbcf"/>
+      <stop offset="0.74" stop-color="#f3f4f6"/>
+      <stop offset="0.9" stop-color="#ced1d5"/>
+      <stop offset="1" stop-color="#9a9ea4"/>
+    </linearGradient>
+    <linearGradient id="sheen" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="380" y2="-240" spreadMethod="repeat">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.38" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.46" stop-color="#fff" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.78" stop-color="#000" stop-opacity="0"/>
+      <stop offset="0.84" stop-color="#000" stop-opacity="0.12"/>
+      <stop offset="0.9" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="0" y1="230" x2="0" y2="472">
+      <stop offset="0" stop-color="#ffe680"/>
+      <stop offset="0.45" stop-color="#ffbf2a"/>
+      <stop offset="0.8" stop-color="#f29800"/>
+      <stop offset="1" stop-color="#c96c00"/>
+    </linearGradient>
+    <pattern id="hex" patternUnits="userSpaceOnUse" width="24.25" height="42" x="1548" y="229">
+      <rect width="24.25" height="42" fill="#141416"/>
+      <path d="M0,-14 L12.12,-7 L12.12,7 L0,14 L-12.12,7 L-12.12,-7 Z M24.25,-14 L36.37,-7 L36.37,7 L24.25,14 L12.12,7 L12.12,-7 Z M12.12,7 L24.25,14 L24.25,28 L12.12,35 L0,28 L0,14 Z M0,28 L12.12,35 L12.12,49 L0,56 L-12.12,49 L-12.12,35 Z M24.25,28 L36.37,35 L36.37,49 L24.25,56 L12.12,49 L12.12,35 Z" fill="none" stroke="#b9780f" stroke-width="1.6" stroke-opacity="0.85"/>
+    </pattern>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="7" height="7">
+      <circle cx="3.5" cy="3.5" r="1.45" fill="#5a5d63" fill-opacity="0.6"/>
+    </pattern>
+    <filter id="glowGold" x="-60%" y="-30%" width="220%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9" result="b"/>
+      <feFlood flood-color="#ff9a1a" flood-opacity="0.85"/>
+      <feComposite in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <path id="A" d="M460,207 L652,467 L585,467 L460,292 L336,467 L270,467 Z"/>
+    <path id="N" d="M661,467 L661,250 L695,250 L876,397 L876,250 L929,250 L929,467 L871,467 L713,338 L713,467 Z"/>
+    <path id="U" d="M961,250 L1010,250 L1010,384 Q1010,410 1036,410 L1151,410 Q1177,410 1177,384 L1177,250 L1226,250 L1226,401 Q1226,467 1160,467 L1027,467 Q961,467 961,401 Z"/>
+    <path id="B" fill-rule="evenodd" d="M1255,250 L1462,250 Q1508,250 1508,296 L1508,320 Q1508,340 1487,347 Q1520,357 1520,392 L1520,412 Q1520,468 1464,468 L1255,468 Z M1304,292 L1438,292 Q1458,292 1458,312 L1458,323 Q1458,343 1438,343 L1304,343 Z M1304,374 L1440,374 Q1462,374 1462,396 L1462,404 Q1462,426 1440,426 L1304,426 Z"/>
+    <path id="I" d="M1548,251 L1642,229 L1642,471 L1548,471 Z"/>
+    <path id="S" d="M1932,250 L1712,250 Q1662,250 1662,298 L1662,335 Q1662,378 1705,378 L1880,378 L1880,422 L1690,422 L1655,467 L1895,467 Q1943,467 1943,419 L1943,385 Q1943,338 1895,338 L1722,338 L1722,297 L1893,297 Z"/>
+    <clipPath id="clipI"><use xlink:href="#I"/></clipPath>
+    <clipPath id="clipU"><use xlink:href="#U"/></clipPath>
+    <clipPath id="clipChrome">
+      <use xlink:href="#A"/><use xlink:href="#N"/><use xlink:href="#U"/><use xlink:href="#B"/><use xlink:href="#S"/>
+    </clipPath>
+  </defs>
+
+  <g fill="#ff8a10" opacity="0.55" filter="url(#soft)">
+    <ellipse cx="318" cy="430" rx="34" ry="22"/>
+    <ellipse cx="461" cy="455" rx="90" ry="16"/>
+    <ellipse cx="1500" cy="455" rx="34" ry="14"/>
+    <ellipse cx="1595" cy="350" rx="60" ry="130"/>
+    <ellipse cx="1930" cy="445" rx="30" ry="18"/>
+  </g>
+
+  <path d="M460,292 L585,467 L336,467 Z" fill="#1a1b1e"/>
+  <g stroke="#1a1b1e" stroke-width="6" stroke-linejoin="miter" fill="url(#chrome)" paint-order="stroke">
+    <use xlink:href="#A"/><use xlink:href="#N"/><use xlink:href="#U"/><use xlink:href="#B"/><use xlink:href="#S"/>
+  </g>
+  <rect x="238" y="178" width="1737" height="322" fill="url(#sheen)" clip-path="url(#clipChrome)"/>
+  <rect x="985" y="418" width="218" height="46" fill="url(#dots)" clip-path="url(#clipU)"/>
+
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#4a4d53" stroke-width="3.2">
+      <path d="M395,300 L448,266"/><path d="M381,320 L432,288"/><path d="M370,336 L410,311"/>
+      <path d="M670,287 L740,344"/><path d="M700,289 L775,350"/>
+      <path d="M1340,271 L1392,271 L1404,259 L1460,259 Q1493,259 1493,292 L1493,322"/>
+      <path d="M1877,257 L1805,292"/><path d="M1880,342 L1815,371"/><path d="M1897,343 L1838,370"/>
+      <path d="M1835,428 L1745,465"/><path d="M1855,428 L1767,465"/>
+    </g>
+    <g stroke="#ffffff" stroke-width="1.3" stroke-opacity="0.85" transform="translate(1.2,1.6)">
+      <path d="M395,300 L448,266"/><path d="M381,320 L432,288"/><path d="M370,336 L410,311"/>
+      <path d="M670,287 L740,344"/><path d="M700,289 L775,350"/>
+      <path d="M1340,271 L1392,271 L1404,259 L1460,259 Q1493,259 1493,292 L1493,322"/>
+      <path d="M1877,257 L1805,292"/><path d="M1880,342 L1815,371"/><path d="M1897,343 L1838,370"/>
+      <path d="M1835,428 L1745,465"/><path d="M1855,428 L1767,465"/>
+    </g>
+    <circle cx="1340" cy="271" r="4" stroke="#4a4d53" stroke-width="2.5" fill="#d9dbde"/>
+  </g>
+
+  <g filter="url(#glowGold)">
+    <path d="M461,343 L553,467 L369,467 Z" fill="url(#gold)" stroke="#7a4300" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+
+  <g>
+    <use xlink:href="#I" fill="#1a1b1e" stroke="#1a1b1e" stroke-width="6" stroke-linejoin="miter"/>
+    <g clip-path="url(#clipI)">
+      <rect x="1540" y="220" width="110" height="260" fill="url(#hex)"/>
+      <path d="M1540,200 L1630,200 L1627,228 C1610,256 1576,286 1540,318 Z" fill="url(#chrome)"/>
+      <path d="M1540,200 L1630,200 L1627,228 C1610,256 1576,286 1540,318 Z" fill="url(#sheen)"/>
+      <path d="M1646,297 C1644,356 1586,391 1555,461 L1546,480 L1650,480 L1650,297 Z" fill="url(#chrome)"/>
+      <path d="M1646,297 C1644,356 1586,391 1555,461 L1546,480 L1650,480 L1650,297 Z" fill="url(#sheen)"/>
+      <path d="M1636,226 C1638,330 1566,355 1544,446 L1544,462 L1550,455 C1580,385 1640,350 1646,290 L1646,226 Z" fill="url(#gold)" stroke="#1a1b1e" stroke-width="3"/>
+    </g>
+    <g filter="url(#glowGold)">
+      <path d="M1550,250 L1627,232" stroke="#ffc23a" stroke-width="3" stroke-linecap="round"/>
+      <path d="M1558,469 L1628,469" stroke="#ffc23a" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.2">
+    <use xlink:href="#A"/><use xlink:href="#N"/><use xlink:href="#U"/><use xlink:href="#B"/><use xlink:href="#S"/>
+  </g>
+</svg>
