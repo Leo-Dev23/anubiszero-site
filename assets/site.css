@@ -260,3 +260,6 @@ tr:last-child td{border-bottom:0}
 .site-footer .legal{grid-column:1/-1;border-top:1px solid var(--navy-rule-2);padding-top:20px}
 @media (max-width:700px){.site-footer .wrap{grid-template-columns:1fr}.site-footer nav{justify-content:flex-start}}
 .sheet td:not(:first-child){white-space:normal;font-weight:400;color:var(--ink)}
+.steps-long{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.steps-long li::after{display:none}
+.steps-long li:nth-child(2)::before{background:var(--white);border-color:var(--navy)} .steps-long li:first-child::before{background:var(--orange);border-color:var(--orange)}
