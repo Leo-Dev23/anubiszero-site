@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anubis Zero | Authorized External Security Assessments</title>
 <meta name="description" content="External vulnerability assessments of your websites, domains and public servers, reviewed by a person, with a plain-language report. Free Exposure Check on request; full assessments from $795.">
-<meta name="theme-color" content="#0C0F13">
+<meta name="theme-color" content="#13234A">
 <link rel="canonical" href="https://www.anubiszero.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Anubis Zero">
@@ -15,12 +15,12 @@
 <meta property="og:image" content="https://www.anubiszero.com/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/anubis-logo.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/ChakraPetch-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<header class="site-header">
+<div class="site-top navy dots"><header class="site-header">
 <div class="wrap">
 <a class="brand" href="index.html" aria-label="Anubis Zero home"><img src="assets/anubis-logo.svg" alt="Anubis" width="183" height="34"></a>
 <nav class="nav" aria-label="Main">
@@ -29,7 +29,7 @@
 <a href="index.html#how">How it works</a>
 <a href="authorization.html">Authorization</a>
 <a href="index.html#about">About</a>
-<a class="btn btn-ember" href="contact.html">Book a scope call</a>
+<a class="btn btn-ember" href="contact.html">Request a scoping call</a>
 </nav>
 <details class="menu">
 <summary aria-label="Open menu">Menu</summary>
@@ -39,128 +39,182 @@
 <a href="index.html#how">How it works</a>
 <a href="authorization.html">Authorization</a>
 <a href="index.html#about">About</a>
-<a class="btn btn-ember" href="contact.html">Book a scope call</a>
+<a class="btn btn-ember" href="contact.html">Request a scoping call</a>
 </nav>
 </details>
 </div>
-</header>
+</header></div>
 <main>
 
-<section class="hero">
+<section class="hero navy dots">
 <div class="wrap">
-<div>
-<h1>See your business the way an attacker does.</h1>
-<p class="lede">Anubis Zero runs authorized external security assessments of your websites, domains and public servers, then gives you a plain-language report that says what to fix first.</p>
+<div class="hero-copy">
+<h1>Know what your business shows the internet.</h1>
+<p class="lede">We find your websites, forgotten subdomains and open servers, test them with your written permission, and tell you in plain language what to fix first.</p>
 <div class="btn-row">
-<a class="btn btn-ember" href="contact.html">Book a free scope call</a>
-<a class="btn btn-steel" href="services.html"><span>See pricing</span></a>
+<a class="btn btn-ember" href="contact.html">Request a free scoping call</a>
+<a class="link-arrow" href="#report">See a sample report</a>
 </div>
-<p class="hero-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F08A24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>Nothing is tested until you sign an authorization.</p>
 </div>
 
-<figure class="readout readout-frame cut" style="margin:0" aria-label="Excerpt from the Anubis Zero sample report">
-<div class="readout-inner cut">
-<div class="readout-top"><span><b>example.test</b> &#8226; 2 systems</span><span>Sample report</span></div>
-<div class="risk"><span class="risk-badge">Critical</span><p>Overall risk. Five fixes close every Critical and High issue.</p></div>
-<div class="sev">
-<div style="--c:var(--crit)"><b>4</b><span>Critical</span></div>
-<div style="--c:var(--high)"><b>6</b><span>High</span></div>
-<div style="--c:var(--med)"><b>11</b><span>Medium</span></div>
-<div style="--c:var(--low)"><b>3</b><span>Low</span></div>
-<div style="--c:var(--info)"><b>3</b><span>Info</span></div>
-</div>
-<ul class="findings">
-<li><i></i><span>WordPress engine is out of date</span><em>exploited</em></li>
-<li><i></i><span>File manager plugin allows code upload</span><em>exploited</em></li>
-<li><i></i><span>Payment key may be exposed</span><em>to confirm</em></li>
-<li><i></i><span>Cloud key pair may be exposed</span><em>to confirm</em></li>
-</ul>
-<figcaption class="readout-foot"><span>Fictional company. Real report format.</span><a href="assets/anubis-sample-report.pdf" target="_blank" rel="noopener">Open the full sample (PDF)</a></figcaption>
-</div>
+<figure class="map">
+<div class="map-top"><span><strong>Outside view</strong> of example.test</span><span>2 systems, 27 issues</span></div>
+<svg viewBox="0 0 600 420" role="img" aria-label="Map of example.test: the website www.example.test carries the critical findings, the mail server has only medium and low findings, and the domain's email policy can be forged">
+<g fill="none" stroke="#1E2F59" stroke-width="1"><circle cx="300" cy="210" r="95"/><circle cx="300" cy="210" r="185" stroke-dasharray="2 6"/></g>
+<g stroke="#3E5285" stroke-width="1.5" fill="none"><path d="M300 210 L115 210"/><path d="M300 210 L485 210"/><path d="M300 210 L525 66"/></g>
+<g stroke="#F0841C" stroke-width="2" fill="none" stroke-dasharray="5 5"><path d="M115 210 L130 66"/><path d="M115 210 L350 66"/><path d="M115 210 L130 354"/><path d="M115 210 L360 354"/></g>
+<circle class="pulse" cx="300" cy="210" r="24" fill="none" stroke="#7D8DB3" stroke-width="1"/>
+<rect x="236" y="188" width="128" height="44" rx="22" fill="#E9ECF2"/>
+<text x="300" y="215" text-anchor="middle" font-size="15" font-weight="700" fill="#13234A">example.test</text>
+<rect x="16" y="182" width="198" height="56" rx="8" fill="#F0841C"/>
+<text x="30" y="205" font-size="13" font-weight="700" fill="#13234A">www.example.test</text>
+<text x="30" y="224" font-size="12" fill="#13234A">192.0.43.10, 3 critical, 6 high</text>
+<rect x="390" y="182" width="194" height="56" rx="8" fill="#0B1633" stroke="#5B6C97"/>
+<text x="404" y="205" font-size="13" font-weight="600" fill="#E9ECF2">mail.example.test</text>
+<text x="404" y="224" font-size="12" fill="#9AA6C4">192.0.43.20, 4 medium, 2 low</text>
+<g class="f1">
+<rect x="16" y="40" width="210" height="52" rx="8" fill="#0B1633" stroke="#F0841C" stroke-width="1.5"/>
+<text x="30" y="60" font-size="11" font-weight="700" fill="#F6B36A">Critical</text>
+<text x="30" y="78" font-size="12" fill="#E9ECF2">WordPress 6.9.4, exploited flaws</text>
+<rect x="240" y="40" width="210" height="52" rx="8" fill="#0B1633" stroke="#F0841C" stroke-width="1.5"/>
+<text x="254" y="60" font-size="11" font-weight="700" fill="#F6B36A">Critical</text>
+<text x="254" y="78" font-size="12" fill="#E9ECF2">Stripe live key on a public page</text>
+</g>
+<g class="f2">
+<rect x="16" y="328" width="220" height="52" rx="8" fill="#0B1633" stroke="#F0841C" stroke-width="1.5"/>
+<text x="30" y="348" font-size="11" font-weight="700" fill="#F6B36A">Critical</text>
+<text x="30" y="366" font-size="12" fill="#E9ECF2">File manager plugin allows upload</text>
+<rect x="250" y="328" width="210" height="52" rx="8" fill="#0B1633" stroke="#F0841C" stroke-width="1.5"/>
+<text x="264" y="348" font-size="11" font-weight="700" fill="#F6B36A">Critical</text>
+<text x="264" y="366" font-size="12" fill="#E9ECF2">AWS keys in the site's scripts</text>
+</g>
+<g class="f3">
+<rect x="464" y="40" width="122" height="52" rx="8" fill="#0B1633" stroke="#5B6C97"/>
+<text x="476" y="60" font-size="11" font-weight="700" fill="#9AA6C4">Medium</text>
+<text x="476" y="78" font-size="12" fill="#E9ECF2">Email can be forged</text>
+</g>
+</svg>
+<figcaption><span>Taken from our <a href="assets/anubis-sample-report.pdf" target="_blank" rel="noopener">sample report</a> on a fictional company.</span><span class="key"><i></i>Needs attention</span></figcaption>
 </figure>
 </div>
-</section>
-
-<section class="section">
-<div class="wrap split">
-<div>
-<h2>What we check</h2>
-<p class="soft" style="margin-top:16px">Everything about your business that anyone on the internet can reach.</p>
-<ul class="ticks">
-<li>Domains and subdomains, including ones you forgot you had</li>
-<li>Public servers, open ports and the services running on them</li>
-<li>Websites and web applications</li>
-<li>TLS certificates, email security records and outdated software</li>
+<div class="strip">
+<ul class="wrap">
+<li><strong>Signed authorization first</strong>Nothing is tested before you sign.</li>
+<li><strong>Every finding validated</strong>False alarms are removed by hand.</li>
+<li><strong>Protected reports</strong>Password-protected, password sent separately.</li>
+<li><strong>Fixed prices</strong>Published below, quoted in writing.</li>
 </ul>
 </div>
-<div>
-<h2>What you get</h2>
-<p class="soft" style="margin-top:16px">A report written for the person who has to make the decision, not only for IT. It opens with an overall risk rating and the top three issues, then lists every confirmed finding with evidence and step-by-step fixes.</p>
-<p class="soft" style="margin-top:18px">A person reviews every result and removes false positives before anything reaches you.</p>
-<p style="margin-top:28px"><a class="btn btn-steel" href="assets/anubis-sample-report.pdf" target="_blank" rel="noopener"><span style="display:inline-flex;gap:10px;align-items:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 14h6M9 18h4"/></svg>See a sample report (PDF)</span></a></p>
+</section>
+
+<section class="section" id="check">
+<div class="wrap split">
+<div><h2>The risky part is usually something nobody knew was still online.</h2></div>
+<div class="wide">
+<p class="lede">A plugin nobody updated. A payment key left on a public page. A backup file anyone can download. We look at everything a stranger can reach, and only what you list in your authorization.</p>
+<dl class="defs">
+<div><dt>Domains and subdomains</dt><dd>Including the ones you forgot, and your email security records.</dd></div>
+<div><dt>Public servers</dt><dd>Open ports and the software behind them, checked against known flaws.</dd></div>
+<div><dt>Websites and web apps</dt><dd>Outdated software, exposed admin pages and risky settings.</dd></div>
+<div><dt>Certificates</dt><dd>Expired or weak TLS, before your customers see a browser warning.</dd></div>
+</dl>
 </div>
 </div>
 </section>
 
-<section class="section band">
+<section class="section band-alt report" id="report">
 <div class="wrap">
-<div class="section-head"><h2>Why clients call us</h2><p>Most engagements start with one of these.</p></div>
-<div class="reasons">
-<p><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F08A24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/></svg>A cyber insurance renewal asks about external vulnerability scanning</p>
-<p><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F08A24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8l4 4v12H4V4z"/><path d="M8 11h8M8 15h5"/></svg>A customer or partner sent a security questionnaire</p>
-<p><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F08A24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></svg>The website or servers changed and nobody has looked since</p>
-<p><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F08A24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/></svg>They want an outside view before something goes wrong</p>
+<div class="report-copy">
+<h2>A report the owner can read, with fixes the IT person can follow.</h2>
+<p>Every finding is reviewed by a person and ranked by real business risk. The first page tells you what to fix this week. The rest gives your IT person the evidence and the steps.</p>
+<a class="btn btn-steel" href="assets/anubis-sample-report.pdf" target="_blank" rel="noopener">Download the sample report (PDF)</a>
+</div>
+<div class="sheets">
+<div class="sheet-back" aria-hidden="true">External assessment, example.test</div>
+<div class="sheet">
+<div class="sheet-head"><b>Executive summary</b><span>Page 1 of 3</span></div>
+<p class="x">Overall risk: critical.</p>
+<p class="soft" style="margin-top:6px">Five fixes close every critical and high issue.</p>
+<div class="sevbar" role="img" aria-label="27 issues: 4 critical, 6 high, 11 medium, 3 low, 3 informational"><span style="flex:4;background:#13234A"></span><span style="flex:6;background:#F0841C"></span><span style="flex:11;background:#F6C08A"></span><span style="flex:3;background:#CFD6E2"></span><span style="flex:3;background:#E4E8EF"></span></div>
+<div class="sevkey"><span><b>4</b> critical</span><span><b>6</b> high</span><span><b>11</b> medium</span><span><b>3</b> low</span><span><b>3</b> informational</span></div>
+<table>
+<caption>Recommended order of work</caption>
+<tbody>
+<tr><td>1</td><td>Check and replace the exposed Stripe and AWS keys<div>Closes 2 critical. Effort: low.</div></td></tr>
+<tr><td>2</td><td>Remove leftover files from the web root<div>Closes 1 high. Effort: low.</div></td></tr>
+<tr><td>3</td><td>Update WordPress and the plugins with exploited flaws<div>Closes 2 critical, 5 high. Effort: medium.</div></td></tr>
+</tbody>
+</table>
+</div>
 </div>
 </div>
 </section>
 
-<section class="section">
+<section class="section" id="pricing">
 <div class="wrap">
-<div class="section-head"><h2>Three ways to work with us</h2><p>Start free, buy one full assessment, or have us run it every quarter. Every finding is validated before it reaches you.</p></div>
-<div class="rail">
-<a href="services.html#free"><h3>Free Exposure Check</h3><span class="for">Light checks of one domain, on request</span><span class="price">$0 <small>one per business</small></span><span class="arrow" aria-hidden="true">&#8250;</span></a>
-<a href="services.html#full"><h3>Full Assessment</h3><span class="for">Everything Anubis does, findings validated</span><span class="price">$795 <small>one-time</small></span><span class="arrow" aria-hidden="true">&#8250;</span></a>
-<a class="featured" href="services.html#quarterly"><h3>Quarterly Protection</h3><span class="for">A Full Assessment every quarter</span><span class="price">$1,995 <small>/year</small></span><span class="arrow" aria-hidden="true">&#8250;</span></a>
+<div class="section-head"><h2>Pricing</h2><p>Every finding in a paid assessment is validated by hand. Prices cover 1 IP address or hostname. <a href="services.html">See everything that's included</a>.</p></div>
+<div class="plans">
+<article class="plan" id="free"><div class="plan-in">
+<h3>Free Exposure Check</h3>
+<p class="pitch">A quick look before you commit to anything.</p>
+<p class="amount">$0</p><p class="term">On request, one per business</p>
+<ul><li>Light checks of your domain</li><li>A 1 to 2 page summary of what we saw</li><li>Starts once you verify you own the domain and accept a short authorization</li></ul>
+<a class="link-arrow" href="contact.html" style="margin-top:auto">Request a free check</a>
+</div></article>
+<article class="plan"><div class="plan-in">
+<h3>Full Assessment</h3>
+<p class="pitch">Everything we test, one time.</p>
+<p class="amount">$795</p><p class="term">One time, 1 IP or hostname. Extra targets $95 each.</p>
+<ul><li>Validated findings with evidence</li><li>A fix plan in order of priority</li><li>30-minute walkthrough call</li><li>Attestation letter you can share</li><li>One free rescan within 60 days</li></ul>
+<a class="btn btn-steel" href="contact.html">Request a Full Assessment</a>
+</div></article>
+<article class="plan featured"><div class="plan-in">
+<span class="tag">Best value</span>
+<h3 style="color:#fff">Quarterly Protection</h3>
+<p class="pitch">Stay checked all year, not just once.</p>
+<p class="amount">$1,995<small> a year</small></p><p class="term">Or $499 a quarter. 1 IP or hostname. Extra targets $295 each a year.</p>
+<ul><li>A full validated assessment every quarter</li><li>Each report compared with the last: new, fixed and still open</li><li>Attestation letter updated every quarter</li><li>Walkthrough call on request</li></ul>
+<p class="credit">Upgrading from a Full Assessment within 60 days? Your $795 comes off the first year.</p>
+<a class="btn btn-ember" href="contact.html">Start Quarterly Protection</a>
+</div></article>
 </div>
-<p style="margin-top:28px"><a href="services.html" style="font-weight:600">Compare what each offer includes</a></p>
 </div>
 </section>
 
 <section class="section band" id="how">
 <div class="wrap">
-<div class="section-head"><h2>How it works</h2><p>From first call to confirmed fixes, in five steps.</p></div>
+<div class="section-head"><h2>How it works</h2></div>
 <ol class="steps">
-<li><h3>Scope call</h3><p>Free, 20 minutes. We recommend an offer and send a written quote.</p></li>
-<li><h3>Authorization</h3><p>You sign an authorization listing every asset in scope. We verify ownership.</p></li>
-<li><h3>Assessment</h3><p>We test from the public internet in the agreed window. Critical issues are reported right away.</p></li>
-<li><h3>Report</h3><p>Reviewed by a person, delivered encrypted, ranked by real business risk.</p></li>
-<li><h3>Walkthrough and rescan</h3><p>A 30-minute call on the fix plan, then a free rescan within 60 days to confirm the fixes.</p></li>
+<li><h3>Scoping call</h3><p>Free, 20 minutes. You get a written quote.</p></li>
+<li><h3>You sign the authorization</h3><p>It lists every asset in scope. Nothing is tested before this.</p></li>
+<li><h3>Assessment</h3><p>Run in an agreed window. Critical issues are reported right away.</p></li>
+<li><h3>Report</h3><p>Validated by a person and delivered as a password-protected PDF.</p></li>
+<li><h3>Walkthrough and rescan</h3><p>We go through the fixes, then rescan to confirm they worked.</p></li>
 </ol>
 </div>
 </section>
 
-<section class="section">
-<div class="wrap split">
-<div class="panel panel-ember cut">
-<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F08A24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>
-<h2 style="margin:18px 0 14px;font-size:30px">Authorized work only</h2>
-<p class="soft">We never scan a system without written permission. Every engagement starts with a signed authorization to test that lists exactly what is in scope.</p>
-<p style="margin-top:22px"><a href="authorization.html" style="font-weight:600">How authorization works</a></p>
-</div>
-<div id="about">
-<h2 style="font-size:30px;margin-bottom:22px">About</h2>
-<p class="about-name">Leandro Garcia</p>
-<p class="muted" style="font-size:15px;margin-bottom:20px">Founder. 15+ years in cybersecurity.</p>
-<p class="soft">Anubis Zero is a Georgia security practice run by Leandro Garcia. Every assessment runs on Anubis, the platform built in-house, and every finding is read by a person before it reaches you.</p>
-<p class="soft" style="margin-top:16px">Leandro brings more than 15 years of experience in cybersecurity to every engagement.</p>
+<section class="section" id="about">
+<div class="wrap">
+<div style="max-width:760px">
+<h2>You work with the person who does the testing.</h2>
+<p class="lede" style="margin-top:24px">Anubis Zero is run by Leandro Garcia, who has spent more than 15 years in cybersecurity. Every assessment runs on Anubis, a platform he built, and he reads every finding before it reaches you.</p>
+<dl class="facts">
+<div><dt>Experience</dt><dd>15+ years</dd></div>
+<div><dt>Based in</dt><dd>Georgia, USA</dd></div>
+<div><dt>Contact</dt><dd><a href="mailto:leandro@anubiszero.com">leandro@anubiszero.com</a></dd></div>
+</dl>
 </div>
 </div>
 </section>
 
-<section class="section-tight band closer">
+<section class="closer navy dots">
 <div class="wrap">
-<h2>Find out what your business looks like from the outside.</h2>
-<a class="btn btn-ember" href="contact.html">Book a free 20-minute scope call</a>
+<div>
+<h2>Nothing is tested until you sign.</h2>
+<p>Start with a free 20-minute call. We'll tell you which assessment fits, and send the authorization for you to review.</p>
+</div>
+<a class="btn btn-ember" href="contact.html">Request a free scoping call</a>
 </div>
 </section>
 
