@@ -263,3 +263,33 @@ tr:last-child td{border-bottom:0}
 .steps-long{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .steps-long li::after{display:none}
 .steps-long li:nth-child(2)::before{background:var(--white);border-color:var(--navy)} .steps-long li:first-child::before{background:var(--orange);border-color:var(--orange)}
+/* Animated hero (Marketing Director design, 2026-12-12) */
+.sweep{transform-origin:300px 210px;animation:spin 7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mlist{display:none;list-style:none;margin:14px 0 0;padding:0;font-size:14px;color:var(--on-navy)}
+.mlist li{padding:10px 0;border-top:1px solid var(--navy-rule)}
+.mlist b{color:var(--orange-on-navy)}.mlist b.med{color:#C3CAD8}
+.sev{margin-top:10px;padding:14px 4px;border-top:1px solid var(--navy-rule)}
+.tot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px;animation:flag .5s ease-out 3.4s both}
+.tot span:first-child{white-space:nowrap;font-size:20px;font-weight:800;color:#fff;font-stretch:125%}
+.tot span:last-child{font-size:13px;color:var(--on-navy-muted);white-space:nowrap}
+.sev-grid{display:grid;grid-template-columns:96px minmax(0,1fr) 28px;gap:7px 12px;align-items:center;font-size:13px;color:#C9D0DE}
+.sev-grid .bar{height:8px;background:#16244A;border-radius:4px}
+.sev-grid .bar>span{display:block;height:100%;border-radius:4px}
+.sev-grid .n{text-align:right;color:#fff;font-weight:700}
+.b1{background:#F0841C}.b2{background:#F6B36A}.b3{background:#9AA6C4}.b4{background:#5B6C97}.b5{background:#3E5285}
+.grow{transform-origin:left center;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}}
+.b1.grow{animation-delay:2.2s}.b2.grow{animation-delay:2.35s}.b3.grow{animation-delay:2.5s}.b4.grow{animation-delay:2.65s}.b5.grow{animation-delay:2.8s}
+@media (max-width:640px){.map .msvg{display:none}.mlist{display:block}}
+/* Breach cost band */
+.costs{background:#fff;border-top:1px solid #DDE2EA;border-bottom:1px solid #DDE2EA}
+.costs h2{font-size:clamp(30px,6vw,40px);line-height:1.12;max-width:760px}
+.cost-grid{margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px 48px}
+.cost{border-top:3px solid var(--orange);padding-top:22px}.cost.c2{border-top-color:var(--navy)}.cost.c3{border-top-color:#CFD6E2}
+.cost p{margin:14px 0 0;color:#3B4660}
+.cost p.fig{margin:0;font-size:56px;font-weight:800;line-height:1;font-stretch:125%;color:var(--ink)}
+.cost p.src{font-size:13px;color:#5A6680}
+.cost-close{margin:44px 0 0;max-width:640px;font-size:19px;color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.sweep,.grow,.tot,.mlist li{animation:none}}
+.mlist li:first-child{border-top:0}

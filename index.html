@@ -59,8 +59,9 @@
 
 <figure class="map">
 <div class="map-top"><span><strong>Outside view</strong> of example.test</span><span>2 systems, 27 issues</span></div>
-<svg viewBox="0 0 600 420" role="img" aria-label="Map of example.test: the website www.example.test carries the critical findings, the mail server has only medium and low findings, and the domain's email policy can be forged">
+<svg class="msvg" viewBox="0 0 600 420" role="img" aria-label="Map of example.test: the website www.example.test carries the critical findings, the mail server has only medium and low findings, and the domain's email policy can be forged">
 <g fill="none" stroke="#1E2F59" stroke-width="1"><circle cx="300" cy="210" r="95"/><circle cx="300" cy="210" r="185" stroke-dasharray="2 6"/></g>
+<path class="sweep" d="M300 210 L300 25 A185 185 0 0 1 424 73 Z" fill="#F0841C" fill-opacity="0.07"/>
 <g stroke="#3E5285" stroke-width="1.5" fill="none"><path d="M300 210 L115 210"/><path d="M300 210 L485 210"/><path d="M300 210 L525 66"/></g>
 <g stroke="#F0841C" stroke-width="2" fill="none" stroke-dasharray="5 5"><path d="M115 210 L130 66"/><path d="M115 210 L350 66"/><path d="M115 210 L130 354"/><path d="M115 210 L360 354"/></g>
 <circle class="pulse" cx="300" cy="210" r="24" fill="none" stroke="#7D8DB3" stroke-width="1"/>
@@ -94,7 +95,24 @@
 <text x="476" y="78" font-size="12" fill="#E9ECF2">Email can be forged</text>
 </g>
 </svg>
-<figcaption><span>Taken from our <a href="assets/anubis-sample-report.pdf" target="_blank" rel="noopener">sample report</a> on a fictional company.</span><span class="key"><i></i>Needs attention</span></figcaption>
+<ul class="mlist">
+<li class="f1"><b>Critical</b> WordPress 6.9.4 with exploited flaws</li>
+<li class="f1"><b>Critical</b> File manager plugin allows code upload</li>
+<li class="f2"><b>Critical</b> Stripe live key on a public page</li>
+<li class="f2"><b>Critical</b> AWS keys in the site's scripts</li>
+<li class="f3"><b class="med">Medium</b> Email for the domain can be forged</li>
+</ul>
+<div class="sev" role="img" aria-label="27 issues found: 4 critical, 6 high, 11 medium, 3 low, 3 informational">
+<div class="tot"><span>27 issues found</span><span>by severity</span></div>
+<div class="sev-grid" aria-hidden="true">
+<span>Critical</span><span class="bar"><span class="grow b1" style="width:36%"></span></span><span class="n">4</span>
+<span>High</span><span class="bar"><span class="grow b2" style="width:55%"></span></span><span class="n">6</span>
+<span>Medium</span><span class="bar"><span class="grow b3" style="width:100%"></span></span><span class="n">11</span>
+<span>Low</span><span class="bar"><span class="grow b4" style="width:27%"></span></span><span class="n">3</span>
+<span>Informational</span><span class="bar"><span class="grow b5" style="width:27%"></span></span><span class="n">3</span>
+</div>
+</div>
+<figcaption><span>Example: our <a href="assets/anubis-sample-report.pdf" target="_blank" rel="noopener">sample report</a> on a fictional company.</span><span class="key"><i></i>Needs attention</span></figcaption>
 </figure>
 </div>
 <div class="strip">
@@ -147,6 +165,18 @@
 </table>
 </div>
 </div>
+</div>
+</section>
+
+<section class="section costs" id="costs">
+<div class="wrap">
+<h2>What a breach costs a small business</h2>
+<div class="cost-grid">
+<div class="cost c1"><p class="fig">81%</p><p>of US small businesses had a security or data breach in the past year. More than half of those reported losses of $250,000 to $1 million.</p><p class="src">Identity Theft Resource Center, 2025 Business Impact Report, via <a href="https://www.cfodive.com/news/cyberattacks-force-small-firms-raise-prices-itrc/807603/" target="_blank" rel="noopener">CFO Dive</a></p></div>
+<div class="cost c2"><p class="fig">31%</p><p>of breaches now start with an exploited vulnerability, the most common way in for the first time in the report's 19 years.</p><p class="src"><a href="https://www.verizon.com/about/news/breach-industry-wide-dbir-finds" target="_blank" rel="noopener">Verizon 2026 Data Breach Investigations Report</a></p></div>
+<div class="cost c3"><p class="fig">$4.99M</p><p>is the global average cost of a data breach.</p><p class="src"><a href="https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average" target="_blank" rel="noopener">IBM Cost of a Data Breach Report 2026</a></p></div>
+</div>
+<p class="cost-close">An external assessment looks for exactly the kind of weakness behind that 31%: outdated software and exposed services that anyone on the internet can reach.</p>
 </div>
 </section>
 
