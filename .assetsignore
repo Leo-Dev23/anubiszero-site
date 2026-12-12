@@ -1,0 +1,11 @@
+.git
+.github
+.gitignore
+.assetsignore
+.nojekyll
+wrangler.jsonc
+wrangler.toml
+README.md
+CNAME
+node_modules
+*.py
