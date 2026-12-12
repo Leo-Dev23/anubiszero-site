@@ -242,3 +242,20 @@ tr:last-child td{border-bottom:0}
 @media (max-width:700px){.site-footer .wrap{grid-template-columns:1fr}.site-footer nav{justify-content:flex-start}}
 .readout-top{flex-wrap:wrap}.readout-top span{white-space:nowrap}
 @media (max-width:480px){.readout-inner{padding:20px 18px 18px}.sev b{font-size:22px}.sev div{padding:8px 6px 6px}}
+
+/* who we help */
+.sectors{display:grid;gap:0}
+.sector{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;padding:48px 0;border-bottom:1px solid var(--line);scroll-margin-top:96px}
+.sector-head svg{display:block;margin-bottom:16px}
+.sector-head h2{font-size:clamp(26px,2.8vw,34px)}
+.sector .ticks{margin-top:20px}
+.sector-fit{margin-top:20px;font-size:15px;color:var(--steel-2)}
+.sector-fit b{color:var(--steel)}
+@media (max-width:860px){.sector{grid-template-columns:1fr;gap:16px;padding:36px 0}}
+
+/* legal prose */
+.prose{max-width:760px}
+.prose h2{font-size:24px;margin:40px 0 12px}
+.prose h2:first-child{margin-top:0}
+.prose p{color:var(--steel-2);margin-bottom:14px}
+.prose b{color:var(--steel)}
